@@ -5,11 +5,11 @@
 	"name": "${mod_name}",
 	"description": "${description}",
 	"authors": [
-		"Santiago Santofimio"
+		"SSF Studio"
 	],
 	"contact": {
-		"sources": "https://github.com/santiagosantofimio/effirromplus",
-		"issues": "https://github.com/santiagosantofimio/effirromplus/issues"
+		"sources": "https://github.com/SSF-Studio/effirromplus",
+		"issues": "https://github.com/SSF-Studio/effirromplus/issues"
 	},
 	"license": "MIT",
 	"environment": "*",
